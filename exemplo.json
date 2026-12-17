@@ -1,0 +1,12 @@
+{
+  "consulta": "renovar livro",
+  "k1": 1.5,
+  "b": 0.75,
+  "documentos": [
+    "Como renovar um livro pelo portal da biblioteca",
+    "O prazo para devolver um livro é de sete dias",
+    "Renovar o cartão da biblioteca",
+    "Atividades culturais de julho",
+    "Seu livro está reservado. Para renovar, abra a aba de empréstimos."
+  ]
+}
