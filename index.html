@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ordene documentos por relevância e veja quais termos da consulta pesaram no resultado.">
+  <title>Busca BM25 · Daniel Bosco</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="analise.js"></script>
+  <script defer src="interface.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="https://github.com/Danielbosco5" class="brand"><i aria-hidden="true"></i>Daniel Bosco</a>
+      <a class="source" href="https://github.com/Danielbosco5/busca-bm25">Código no GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <small>Recuperação lexical</small>
+        <h1>Busca BM25</h1>
+        <p>Ordene documentos por relevância e veja quais termos da consulta pesaram no resultado.</p>
+      </div>
+      <button id="download" class="light">Baixar resultado ↓</button>
+    </div>
+    <div class="grid">
+      <section class="input">
+        <div class="row">
+          <h2><label for="data">Entrada JSON</label></h2>
+          <button class="link" id="restore">Restaurar exemplo</button>
+        </div>
+        <p>Edite a consulta e os textos. Ajuste k1 para saturação de frequência e b para normalização de tamanho.</p>
+        <textarea id="data" spellcheck="false" autocorrect="off" autocapitalize="off" aria-describedby="error"></textarea>
+        <div id="error" role="alert"></div>
+        <div class="row actions">
+          <input type="file" id="file" accept=".json,application/json" hidden>
+          <button class="light" id="import">Abrir arquivo</button>
+          <button id="run">Analisar →</button>
+        </div>
+        <p class="privacy">Cálculo local no navegador · Ctrl + Enter para analisar</p>
+      </section>
+      <div class="result">
+        <div id="metrics" aria-live="polite"></div>
+        <section>
+          <div class="row">
+            <h2>Relevância por documento</h2>
+            <span id="status" role="status"></span>
+          </div>
+          <div id="chart"></div>
+          <div class="scroll"><table></table></div>
+          <p class="note">Os escores valem para a consulta e o acervo atuais. A busca ignora caixa e acentuação.</p>
+        </section>
+      </div>
+    </div>
+    <footer>Exemplo com dados fictícios &nbsp; · &nbsp; <a href="https://github.com/Danielbosco5/busca-bm25#como-funciona">Como funciona ↗</a></footer>
+  </main>
+</body>
+</html>
